@@ -245,6 +245,11 @@ Warhammer-scale minis: OK for gaming/paint practice, resin for real quality.
 
 ## Open items
 
-- Exact computer specs being used for development
+- Exact computer specs being used for development. Known so far (2026-12-21): the hardware-lab PC is
+  Matt's previous main PC, with an RTX 5070 Ti (replaced because its CPU ran hot; CPU model not
+  recorded). Use it, or the GMKtec EVO-X2 (Ryzen AI Max+ 395, 64GB), for heavy compute. The main PC
+  (9800X3D + RTX 5080) is reserved for gaming.
+- New related project (2026-12-21): electronic music production + audio electronics, see
+  `notes/music-production/project-plan.md`. The lab PC is its production workstation.
 - List of "sacrificial" hardware — devices safe to break/practice on, distinct from the
   Canon A570 IS (the intended future real target, not a sacrificial device)
