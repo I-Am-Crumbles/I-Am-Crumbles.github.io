@@ -3,7 +3,7 @@
 This is planning/reference material for a possible future Music section, not a published post yet.
 Written by Matt, saved 2026-12-21 by main-PC Claude. Verification notes are at the bottom.
 
-**For lab-PC Claude:** this project runs on the hardware-lab PC (the music production workstation). Nothing is bought or set up yet. Start with Project 01 once the Circuit Tracks and UMC202HD arrive. It reuses the bench and printer in `notes/hardware-hacking/project-context.md`.
+**For lab-PC Claude:** this project runs on the hardware-lab PC (the music production workstation). Updated 2026-12-24: the Circuit Tracks and UMC202HD are here and the FM-1 is awaiting delivery, so Project 01 can start. See `equipment-inventory.md` in this folder for current gear; it is newer than the gear and purchase lists below. It reuses the bench and printer in `notes/hardware-hacking/project-context.md`.
 
 ## Project Overview
 
